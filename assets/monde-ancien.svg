@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="t d">
+<title id="t">Le monde des mythes anciens</title><desc id="d">Un temple antique, un livre ouvert, des étoiles et des symboles mythologiques.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#18264e"/><stop offset="1" stop-color="#4c3976"/></linearGradient><linearGradient id="gold" x2="0" y2="1"><stop stop-color="#ffe8a3"/><stop offset="1" stop-color="#e7a947"/></linearGradient></defs>
+<rect width="640" height="420" rx="32" fill="url(#bg)"/><circle cx="520" cy="95" r="47" fill="#ffdf9e" opacity=".9"/><circle cx="520" cy="95" r="62" fill="none" stroke="#ffdf9e" opacity=".2" stroke-width="2"/>
+<g fill="#fff2cb" opacity=".9"><circle cx="90" cy="70" r="3"/><circle cx="160" cy="125" r="2"/><circle cx="420" cy="50" r="3"/><circle cx="580" cy="205" r="2"/><circle cx="350" cy="95" r="2"/></g>
+<path d="M75 275h405l-26-24H101z" fill="#d9b77b"/><path d="M108 250l168-104 170 104z" fill="#f2d69b" stroke="#ad8350" stroke-width="7"/><path d="M136 250v-9h280v9" fill="#b68b56"/>
+<g fill="#f6dfae" stroke="#af895d" stroke-width="5"><rect x="145" y="250" width="35" height="109"/><rect x="213" y="250" width="35" height="109"/><rect x="281" y="250" width="35" height="109"/><rect x="349" y="250" width="35" height="109"/></g><path d="M112 359h352v18H112z" fill="#c19a65"/>
+<path d="M84 375q108-75 216-12 110-63 252 12v20H84z" fill="#eecb88"/><path d="M92 374q102-59 209-8 120-61 241 8" fill="none" stroke="#fff1c9" stroke-width="5"/>
+<g transform="translate(365 266) rotate(-8)"><path d="M0 32Q58 2 112 32v89Q57 58 0 91z" fill="#fff0c7" stroke="#af7840" stroke-width="5"/><path d="M112 32q57-30 112 0v59q-57-33-112-2z" fill="#f6dca6" stroke="#af7840" stroke-width="5"/><path d="M112 32v87" stroke="#a66d39" stroke-width="5"/><g fill="none" stroke="#8d603b" stroke-width="4"><path d="M15 50q38-14 77 2M15 67q38-14 77 2M129 49q38-14 77 2M129 66q38-14 77 2"/></g></g>
+<g fill="none" stroke="#f7d58c" stroke-width="5" stroke-linecap="round"><path d="M510 260q-22-28 0-56 22 28 0 56z"/><path d="M510 205v-18M487 225l-14-10M533 225l14-10"/></g>
+<text x="42" y="47" fill="#ffe5a5" font-family="Georgia,serif" font-size="21" letter-spacing="3">LES RÉCITS DES ORIGINES</text>
+</svg>
