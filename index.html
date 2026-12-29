@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171d3e">
+  <meta name="description" content="Présentation interactive de français : Le mythe d’aujourd’hui — 3ème secondaire.">
+  <title>Le mythe d’aujourd’hui | Présentation</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#accueil" aria-label="Retour au début">
+      <span class="brand-mark">✦</span><span>LES CLÉS DU FRANÇAIS</span>
+    </a>
+    <div class="listen-toolbar" aria-label="Commandes de présentation audio">
+      <button class="skip-control" id="back10" type="button" title="Reculer de 10 secondes (flèche gauche)" aria-label="Reculer de 10 secondes"><span>↶</span><small>10 s</small></button>
+      <button class="listen-main" id="listenToggle" type="button"><span class="listen-symbol" id="listenSymbol">▶</span><span id="listenLabel">Écouter la présentation</span></button>
+      <button class="skip-control" id="forward10" type="button" title="Avancer de 10 secondes (flèche droite)" aria-label="Avancer de 10 secondes"><small>10 s</small><span>↷</span></button>
+      <button class="stop-control" id="stopReading" type="button" title="Arrêter la lecture" aria-label="Arrêter la lecture">■</button>
+      <details class="reader-options">
+        <summary aria-label="Réglages audio">⚙ <span>Réglages</span></summary>
+        <div class="reader-options-pop">
+          <label for="voiceSelect">Voix française</label>
+          <select id="voiceSelect"><option value="">Voix française par défaut</option></select>
+          <label for="speedSelect">Vitesse de lecture</label>
+          <select id="speedSelect"><option value="0.8">Lente · 0,8×</option><option value="1" selected>Normale · 1×</option><option value="1.15">Dynamique · 1,15×</option><option value="1.3">Rapide · 1,3×</option></select>
+          <p id="readerHint">La lecture utilise la voix française disponible sur ton appareil.</p>
+        </div>
+      </details>
+      <span class="reader-status" id="readerStatus" aria-live="polite">Prêt à commencer</span>
+      <span class="toolbar-divider"></span>
+      <div class="access-tools" aria-label="Accessibilité"><button id="fontDown" type="button" title="Réduire le texte" aria-label="Réduire le texte">A−</button><button id="fontUp" type="button" title="Agrandir le texte" aria-label="Agrandir le texte">A+</button><button id="contrastToggle" type="button" title="Contraste renforcé" aria-label="Activer le contraste renforcé">◐</button></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="accueil" data-speech-section>
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> FRANÇAIS · 3ÈME SECONDAIRE</div>
+        <p class="hero-kicker">Des récits anciens aux héros modernes</p>
+        <h1>LE MYTHE<br><em>D’AUJOURD’HUI</em></h1>
+        <p class="hero-intro">Les mythes appartiennent-ils seulement au passé ? Découvrons comment les récits, les héros et les symboles continuent d’influencer notre imaginaire.</p>
+        <div class="hero-actions"><a class="btn btn-gold" href="#definition">Explorer le thème <span>↘</span></a><span class="hero-listen-hint">Lecture guidée disponible en haut de la page ↗</span></div>
+        <div class="hero-tags"><span>✧ Imaginaire collectif</span><span>✧ Valeurs</span><span>✧ Société</span></div>
+      </div>
+      <div class="hero-art-wrap">
+        <div class="art-sticker sticker-star">✦</div><div class="art-sticker sticker-note">PASSÉ ↔ PRÉSENT</div>
+        <img class="hero-art" src="assets/hero-mythes-anciens-modernes.png" alt="Illustration reliant un livre de mythes anciens à une ville moderne et à un héros contemporain">
+        <div class="art-caption">Une même imagination, de nouvelles formes.</div>
+      </div>
+      <div class="hero-bottom"><span>UNE PRÉSENTATION INTERACTIVE</span><span>FAITES DÉFILER POUR COMMENCER ↓</span></div>
+    </section>
+
+    <section class="section-wrap intro-band" id="definition" data-speech-section>
+      <div class="section-index">1 / COMPRENDRE</div>
+      <div class="section-heading"><p class="eyebrow">LE POINT DE DÉPART</p><h2>Qu’est-ce qu’un <span>mythe</span> ?</h2></div>
+      <div class="definition-grid">
+        <div class="definition-main"><div class="quote-mark">“</div><p class="definition-text">Un mythe est un <strong>récit symbolique</strong> qui raconte une histoire fondamentale, souvent liée aux origines du monde, de l’être humain ou d’une communauté.</p><p class="muted">Dans les sociétés anciennes, il est souvent considéré comme une histoire sacrée et comme une explication de la réalité.</p></div>
+        <div class="definition-side"><div class="mini-icon">✧</div><h3>À retenir</h3><p>Le mythe ne se limite pas à divertir : il transmet une vision du monde, des croyances et des valeurs partagées.</p><div class="pill-row"><span>Récit</span><span>Symboles</span><span>Valeurs</span></div></div>
+      </div>
+      <p class="source-note">Idée issue du cours : le mythe est présenté comme une histoire sacrée et fondamentale. Définition précisée avec le Larousse (voir les sources).</p>
+    </section>
+
+    <section class="dark-section" id="ancien" data-speech-section>
+      <div class="section-wrap split-section">
+        <div class="split-copy"><div class="section-index light-index">2 / LES ORIGINES</div><p class="eyebrow">DANS LES SOCIÉTÉS ANCIENNES</p><h2>Le mythe<br><em>traditionnel</em></h2><p>Dans les sociétés primitives et archaïques, le mythe explique ce qui semble mystérieux et donne un sens aux origines. Il raconte des événements situés dans un temps lointain, souvent peuplé de dieux et d’êtres surnaturels.</p>
+          <div class="fact-stack"><div><span class="fact-number">1</span><p><strong>Une histoire sacrée</strong><br>Elle est liée aux croyances et au sacré.</p></div><div><span class="fact-number">2</span><p><strong>Un récit des origines</strong><br>Il explique la création du monde ou l’apparition d’une réalité.</p></div><div><span class="fact-number">3</span><p><strong>Un modèle</strong><br>Les héros et leurs actions peuvent inspirer les comportements humains.</p></div></div>
+        </div>
+        <div class="illustration-panel"><img src="assets/monde-ancien.svg" alt="Illustration d’un temple ancien, d’un ciel étoilé et d’un livre de récits mythologiques"><span class="image-label">LE TEMPS DES COMMENCEMENTS</span><span class="floating-sticker">✧ HÉROS & DIVINITÉS</span></div>
+      </div>
+    </section>
+
+    <section class="section-wrap" id="fonctions" data-speech-section>
+      <div class="section-index">3 / SON RÔLE</div><div class="section-heading"><p class="eyebrow">POURQUOI RACONTER DES MYTHES ?</p><h2>Les fonctions <span>du mythe</span></h2><p class="section-lead">Le mythe joue plusieurs rôles dans la vie d’une communauté. Les notes du cours insistent notamment sur son importance sociale et culturelle.</p></div>
+      <div class="function-grid">
+        <article class="function-card"><div class="function-symbol symbol-1">◉</div><span class="card-number">1</span><h3>Expliquer</h3><p>Donner une réponse aux grandes questions : les origines, les phénomènes naturels et la place de l’être humain.</p></article>
+        <article class="function-card"><div class="function-symbol symbol-2">♧</div><span class="card-number">2</span><h3>Transmettre</h3><p>Faire passer des croyances, des valeurs, des traditions et des façons de comprendre le monde.</p></article>
+        <article class="function-card"><div class="function-symbol symbol-3">✧</div><span class="card-number">3</span><h3>Inspirer</h3><p>Proposer des héros ou des modèles qui représentent le courage, la sagesse ou la force.</p></article>
+        <article class="function-card"><div class="function-symbol symbol-4">⌂</div><span class="card-number">4</span><h3>Rassembler</h3><p>Renforcer le sentiment d’appartenance et contribuer à la vie sociale et à la culture d’un groupe.</p></article>
+      </div>
+      <div class="highlight-line"><span>✦</span><p><strong>Idée essentielle du cahier :</strong> le mythe est présenté comme un fondement de la vie sociale et de la culture.</p></div>
+    </section>
+
+    <section class="modern-section" id="moderne" data-speech-section>
+      <div class="section-wrap split-section modern-layout">
+        <div class="illustration-panel modern-art"><img src="assets/monde-moderne.svg" alt="Illustration d’un héros contemporain devant une ville, entouré de symboles médiatiques"><span class="image-label">LE MYTHE DANS NOTRE QUOTIDIEN</span></div>
+        <div class="split-copy"><div class="section-index">4 / LE MONDE ACTUEL</div><p class="eyebrow">LE MYTHE N’A PAS DISPARU</p><h2>Il a changé<br><em>de forme !</em></h2><p>Le progrès scientifique et les changements de société n’ont pas fait disparaître le besoin de récits et de modèles. Les mythes peuvent aujourd’hui se retrouver dans la culture populaire, les médias, le sport, le cinéma ou la publicité.</p><p>Une personne célèbre, un personnage fictif ou même une marque peut devenir un symbole collectif lorsqu’on lui associe des rêves, des qualités et un idéal.</p><div class="modern-note"><strong>Attention :</strong> une personne connue n’est pas automatiquement un mythe. Elle le devient lorsqu’elle prend une valeur symbolique dans l’imaginaire collectif.</div></div>
+      </div>
+    </section>
+
+    <section class="section-wrap" id="exemples" data-speech-section>
+      <div class="section-index">5 / OBSERVER</div><div class="section-heading"><p class="eyebrow">DES FORMES CONTEMPORAINES</p><h2>Où trouve-t-on les <span>mythes modernes</span> ?</h2></div>
+      <div class="example-grid">
+        <article class="example-card"><img class="example-photo" src="assets/scene-heros.jpg" alt="Silhouette d’un héros moderne dominant une ville au coucher du soleil"><div class="example-type">FICTION & CINÉMA</div><h3>Les héros populaires</h3><p>Des personnages comme Superman incarnent la force, le courage et la justice. Ils reprennent parfois des traits des héros mythologiques.</p><span class="example-tag">Un idéal héroïque</span></article>
+        <article class="example-card"><img class="example-photo" src="assets/scene-antique.jpg" alt="Statue antique et temple, symboles de l’héroïsme et de l’admiration"><div class="example-type">SPORT & CÉLÉBRITÉ</div><h3>Les figures admirées</h3><p>Une personnalité peut devenir un modèle collectif : elle symbolise la réussite, la discipline, le talent ou le dépassement de soi.</p><span class="example-tag">Un modèle à suivre</span></article>
+        <article class="example-card"><img class="example-photo" src="assets/scene-medias.jpg" alt="Images et écrans représentant les médias et la culture populaire"><div class="example-type">PUBLICITÉ & MARQUES</div><h3>Les objets symboliques</h3><p>Une publicité peut associer un produit au bonheur, à la liberté ou au prestige. L’objet dépasse alors sa simple utilité.</p><span class="example-tag">Un rêve vendu</span></article>
+        <article class="example-card"><img class="example-photo" src="assets/scene-livre.jpg" alt="Livre illustré de récits mythologiques et de symboles"><div class="example-type">RÉSEAUX & MÉDIAS</div><h3>Les images qui circulent</h3><p>Les images, les récits et les tendances diffusés en ligne peuvent construire des figures admirées et des symboles partagés.</p><span class="example-tag">Un imaginaire collectif</span></article>
+      </div>
+      <p class="tiny-note">Exemples d’enrichissement pour illustrer le thème : ils ne signifient pas que chaque célébrité ou chaque marque constitue un mythe au sens strict.</p>
+      <div class="visual-bridge" aria-label="Du monde ancien au monde actuel">
+        <div class="bridge-label"><span>HIER</span><b>Le récit et le symbole</b></div>
+        <div class="bridge-line"><span>✦</span></div>
+        <div class="bridge-label"><span>AUJOURD’HUI</span><b>L’image et l’influence</b></div>
+      </div>
+    </section>
+
+    <section class="comparison-section" id="comparer" data-speech-section>
+      <div class="section-wrap"><div class="section-index">6 / FAIRE LE LIEN</div><div class="section-heading"><p class="eyebrow">HIER & AUJOURD’HUI</p><h2>Deux époques, <span>des points communs</span></h2></div>
+        <div class="comparison-table-wrap"><table class="comparison-table"><thead><tr><th>Critère</th><th>Mythe traditionnel</th><th>Mythe contemporain</th></tr></thead><tbody>
+          <tr><th>Support</th><td>Récits transmis par la tradition, souvent oralement.</td><td>Cinéma, médias, publicité, réseaux et culture populaire.</td></tr>
+          <tr><th>Personnages</th><td>Dieux, êtres surnaturels et héros fondateurs.</td><td>Héros fictifs, célébrités, sportifs ou figures symboliques.</td></tr>
+          <tr><th>Valeurs</th><td>Origines, croyances, règles et identité du groupe.</td><td>Réussite, beauté, liberté, courage, puissance ou prestige.</td></tr>
+          <tr><th>Rôle</th><td>Expliquer le monde et soutenir la vie collective.</td><td>Donner des modèles, créer des désirs et transmettre des représentations.</td></tr>
+        </tbody></table></div>
+        <p class="table-caption">La comparaison est simplifiée pour retenir les grandes différences : les formes et les fonctions peuvent varier selon les sociétés.</p>
+      </div>
+    </section>
+
+    <section class="section-wrap analysis-section" id="analyser" data-speech-section>
+      <div class="section-index">7 / LIRE LES IMAGES</div><div class="analysis-grid"><div><p class="eyebrow">PETITE MÉTHODE</p><h2>Comment <span>décrypter</span> un mythe moderne ?</h2><p class="section-lead">Face à une affiche ou à une image médiatique, il faut chercher le message qui se cache derrière ce que l’on voit.</p><ol class="steps"><li><b>Observer</b><span>Quels personnages, objets, couleurs et symboles apparaissent ?</span></li><li><b>Repérer l’idéal</b><span>Quelle qualité est mise en avant : beauté, réussite, force, liberté ?</span></li><li><b>Comprendre le message</b><span>Quelle idée veut-on nous faire accepter ou désirer ?</span></li><li><b>Prendre du recul</b><span>Est-ce une réalité, une représentation ou une promesse publicitaire ?</span></li></ol></div><div class="analysis-art"><img src="assets/loupe-publicite.svg" alt="Illustration d’une loupe qui examine une affiche publicitaire"><div class="analysis-sticker">REGARD CRITIQUE<br><strong>ACTIVÉ !</strong></div></div></div>
+    </section>
+
+    <section class="vocab-section" id="vocabulaire" data-speech-section>
+      <div class="section-wrap"><div class="section-index light-index">8 / LES MOTS CLÉS</div><div class="section-heading"><p class="eyebrow">VOCABULAIRE À CONNAÎTRE</p><h2>Les mots <em>essentiels</em></h2></div><div class="vocab-grid">
+        <div><b>Récit sacré</b><p>Histoire considérée comme liée au sacré et aux croyances.</p></div><div><b>Symbole</b><p>Élément concret qui représente une idée plus large.</p></div><div><b>Héros mythique</b><p>Personnage exceptionnel, souvent doté de pouvoirs ou de qualités extraordinaires.</p></div><div><b>Imaginaire collectif</b><p>Ensemble d’images, de récits et de représentations partagés par un groupe.</p></div><div><b>Modèle</b><p>Personne ou personnage que l’on admire et que l’on peut vouloir imiter.</p></div><div><b>Mythe contemporain</b><p>Récit ou représentation symbolique qui marque la société actuelle.</p></div>
+      </div></div>
+    </section>
+
+    <section class="section-wrap recap-section" id="bilan" data-speech-section>
+      <div class="section-index">9 / RETENIR</div><div class="recap-card"><div class="recap-burst">✦</div><p class="eyebrow">LE BILAN EN TROIS IDÉES</p><h2>Alors, le mythe<br><em>est-il toujours vivant ?</em></h2><div class="recap-points"><p><span>1</span> Le mythe traditionnel est un récit symbolique, souvent sacré, qui explique les origines et transmet des croyances.</p><p><span>2</span> Il contribue à la vie sociale et à la culture en proposant des valeurs et des modèles.</p><p><span>3</span> Aujourd’hui, les mythes prennent de nouvelles formes à travers les héros, les médias et la publicité.</p></div><p class="final-line">Les mythes ne disparaissent pas : ils se transforment avec les sociétés.</p></div>
+    </section>
+
+    <section class="section-wrap quiz-section" id="quiz" data-speech-section>
+      <div class="section-index">10 / VÉRIFIER</div><div class="section-heading"><p class="eyebrow">MINI-QUIZ</p><h2>As-tu bien <span>compris</span> ?</h2><p class="section-lead">Choisis une réponse pour chaque question et vérifie ton raisonnement.</p></div>
+      <div class="quiz-list">
+        <article class="quiz-card" data-answer="b"><h3>1. Quelle est une caractéristique du mythe traditionnel ?</h3><button class="choice">A. Il est toujours une publicité.</button><button class="choice">B. Il raconte une histoire sacrée liée aux origines.</button><button class="choice">C. Il ne contient aucun symbole.</button><p class="feedback" aria-live="polite"></p></article>
+        <article class="quiz-card" data-answer="a"><h3>2. Que peut transmettre un mythe ?</h3><button class="choice">A. Des croyances et des valeurs.</button><button class="choice">B. Uniquement des dates historiques exactes.</button><button class="choice">C. Seulement des informations scientifiques.</button><p class="feedback" aria-live="polite"></p></article>
+        <article class="quiz-card" data-answer="c"><h3>3. Quel exemple peut illustrer un mythe contemporain ?</h3><button class="choice">A. Une formule mathématique.</button><button class="choice">B. Une liste de courses ordinaire.</button><button class="choice">C. Une figure populaire devenue symbole de courage.</button><p class="feedback" aria-live="polite"></p></article>
+      </div>
+      <div class="quiz-score" id="quizScore" aria-live="polite">0 / 3 bonne réponse</div>
+    </section>
+
+    <section class="sources-section" id="sources" data-speech-section>
+      <div class="section-wrap"><div class="section-index light-index">POUR ALLER PLUS LOIN</div><h2>Sources &amp; repères</h2><div class="sources-grid"><div><h3>Base du cours</h3><p>Notes manuscrites fournies : « De la valeur du mythe ». Les idées reprises sont la dimension sacrée du récit, son rôle dans les sociétés anciennes, les héros et modèles, ainsi que son importance pour la vie sociale et la culture.</p></div><div><h3>Enrichissements documentaires</h3><ul><li><a href="https://www.larousse.fr/encyclopedie/philosophie/mythe/191906" target="_blank" rel="noopener">Larousse – « Mythe »</a> : définition anthropologique du récit symbolique et sacré.</li><li><a href="https://francearchives.gouv.fr/pages_histoire/38877" target="_blank" rel="noopener">FranceArchives – Roland Barthes, <em>Mythologies</em></a> : analyse des mythes dans la culture de masse.</li><li><a href="https://docnum.univ-lorraine.fr/public/DDOC_T_2014_0123_BERKAS.pdf" target="_blank" rel="noopener">Université de Lorraine – étude sur les <em>Mythologies</em> de Roland Barthes</a> : publicité, photographie et cinéma comme supports de messages.</li></ul></div></div><p class="source-disclaimer">Les exemples de héros, de célébrités et de marques sont des illustrations pédagogiques. Ils servent à comprendre le mécanisme symbolique du mythe contemporain.</p><figure class="poster-preview"><img src="assets/poster-le-mythe-daujourdhui.png" alt="Affiche illustrée : Le mythe d’aujourd’hui, entre mythologie ancienne et société moderne"><figcaption>Affiche du thème — du monde antique à l’imaginaire contemporain.</figcaption></figure></div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="footer-inner"><span>✦ LES CLÉS DU FRANÇAIS</span><span>LE MYTHE D’AUJOURD’HUI · 3ÈME SECONDAIRE</span><a href="#accueil">Retour en haut ↑</a></div></footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
